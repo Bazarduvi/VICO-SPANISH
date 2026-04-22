@@ -1,0 +1,57 @@
+{
+  "name": "VICO Spanish — Aprende con IA",
+  "short_name": "VICO Spanish",
+  "description": "Aprende español de forma interactiva con Inteligencia Artificial. Cursos, chat IA, logros y comunidad.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F0E1A",
+  "theme_color": "#6C3FF5",
+  "lang": "es",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Chat con IA",
+      "short_name": "Chat IA",
+      "description": "Abre el chat con VICO tutor",
+      "url": "./index.html#chat",
+      "icons": [{ "src": "icon.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Mis Cursos",
+      "short_name": "Cursos",
+      "description": "Ver cursos de español",
+      "url": "./index.html#courses",
+      "icons": [{ "src": "icon.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
